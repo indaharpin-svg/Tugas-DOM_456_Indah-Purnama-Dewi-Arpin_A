@@ -32,7 +32,7 @@ jobs:
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./klinik-sehatkita-vscode-lengkap/klinik-indah
+          path: ./klinik-indah
 
       - name: Deploy website
         id: deployment
