@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Klinik Indah purnama</title><link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<main class="login-shell">
+  <section class="login-art">
+    <div class="brand"><span class="brand-mark">+</span><span><b>Klinik Indah purnama</b><small>SISTEM INFORMASI KLINIK</small></span></div>
+    <div class="art-copy"><span class="eyebrow">LAYANAN KESEHATAN LEBIH TERTATA</span><h1>Kelola klinik<br>lebih mudah.</h1><p>Satu tempat untuk mengelola pasien, jadwal kunjungan, rekam medis, dan laporan klinik.</p></div>
+    <div class="art-foot">Portal internal Klinik Indah purnama</div>
+  </section>
+  <section class="login-panel">
+    <form id="loginForm" class="login-card">
+      <div class="mobile-brand">✚ Klinik Indah purnama</div>
+      <span class="eyebrow">SELAMAT DATANG KEMBALI</span><h2>Masuk ke akun</h2><p class="muted">Gunakan akun yang telah disediakan.</p>
+      <label for="username">Username</label><input id="username" autocomplete="username" required placeholder="Masukkan username">
+      <label for="password">Password</label><div class="password-wrap"><input id="password" type="password" autocomplete="current-password" required placeholder="Masukkan password"><button type="button" id="togglePassword" aria-label="Tampilkan password">Lihat</button></div>
+      <p id="loginError" class="error" role="alert"></p>
+      <button class="btn-primary login-btn" type="submit">Masuk <span>→</span></button>
+      </form>
+  </section>
+</main>
+<script src="js/auth.js"></script>
+</body></html>

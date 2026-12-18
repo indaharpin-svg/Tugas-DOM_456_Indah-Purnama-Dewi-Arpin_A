@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Klinik Indah Purnama</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell"> 
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#" data-page="dashboard">
+    <span class="brand-mark">K
+
+    </span>
+    <span><b>Klinik Indah Purnama</b><small>SISTEM INFORMASI</small>
+    </span>
+  </a>
+  <div class="nav-caption">MENU UTAMA</div>
+  
+  <nav class="nav">
+    <button class="nav-link active" data-page="dashboard"><span>▦</span>Dashboard</button>
+    <button class="nav-link" data-page="pasien"><span>♙</span>Data Pasien</button>
+    <button class="nav-link" data-page="jadwal"><span>▣</span>Jadwal Kunjungan</button>
+    <button class="nav-link" data-page="rekam"><span>▤</span>Rekam Medis</button>
+    <button class="nav-link" data-page="laporan"><span>▥</span>Laporan</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="side-note">Kelola administrasi klinik dengan lebih praktis.</div><button id="logoutBtn" class="logout-btn"><span>↪</span> Keluar</button></div>
+</aside>
+<div class="main-area">
+<header class="topbar"><button id="menuToggle" class="icon-btn mobile-only" aria-label="Buka menu">☰</button><div class="breadcrumb">Klinik Indah Purnama <span>/</span> <b id="pageTitle">Dashboard</b></div><div class="top-user"><div class="user-avatar" id="userInitial">A</div><div><b id="currentUser">Admin</b><small>Pengguna</small></div></div></header>
+<main id="pageContent" class="page-content"></main>
+<footer class="footer">© 2026 Klinik Indah Purnama · Proyek demonstrasi</footer>
+</div>
+</div>
+<div id="modalRoot"></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/auth.js"></script><script src="js/app.js"></script>
+</body></html>
